@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<head>
+    <title> Calculator </title>
+    <script>
+        document.addEventListener("DOMContentLoaded", function(){
+            document.querySelector("#add").onclick = function(){
+                const n1 = document.querySelector("#n1").value;
+                const n2 = document.querySelector("#n2").value;
+            if (isNaN(n1)|| isNaN (n2)|| n1=="" || n2==""){
+                document.querySelector("#result").innerHTML="please enter valid number";
+                document.querySelector("#result").style.color ="red";
+            }
+            else{
+                document.querySelector("#result").innerHTML = 
+                (Number(n1)+ Number(n2));
+                document.querySelector("#result").style.color ="green";
+            };
+
+            };
+
+            document.querySelector("#sub").onclick = function(){
+                const n1 = document.querySelector("#n1").value;
+                const n2 = document.querySelector("#n2").value;
+                if (isNaN(n1)|| isNaN (n2)|| n1=="" || n2==""){
+                document.querySelector("#result").innerHTML="please enter valid number";
+                document.querySelector("#result").style.color ="red";
+            }
+            else{
+                document.querySelector("#result").innerHTML = 
+                (Number(n1)- Number(n2));
+                document.querySelector("#result").style.color ="green";
+            };
+
+            };
+
+            document.querySelector("#mu").onclick = function(){
+                const n1 = document.querySelector("#n1").value;
+                const n2 = document.querySelector("#n2").value;
+                  if (isNaN(n1)|| isNaN (n2)|| n1=="" || n2==""){
+                document.querySelector("#result").innerHTML="please enter valid number";
+                document.querySelector("#result").style.color ="red";
+            }
+            else{
+               document.querySelector("#result").innerHTML =
+    "multiplicity result: " + (Number(n1) * Number(n2));
+
+                document.querySelector("#result").style.color ="green";
+            };
+            };
+
+
+        })
+
+    </script>
+
+</head>
+<body>
+    <h1> Simple Calculator</h1>
+    <form> 
+        <h3> Number 1:</h3>
+        <input type="text" placeholder="number1" id = "n1">
+        <br>
+         <h3> Number 2:</h3>
+        <input type="text" placeholder="number2" id = "n2">
+        <br>
+        <button id = "add" type="button"> ADD</button>
+        <button id = "sub" type="button"> Substract</button>
+        <button id = "mu" type="button"> Mulitply</button>
+        <br>
+        <div id ="result"></div>
+        
+    </form>
+
+
+</body>
+</html>
